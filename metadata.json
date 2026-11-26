@@ -1,0 +1,6 @@
+{
+  "name": "Crimson Vigil",
+  "description": "A 2D side-scrolling dark-fantasy action game beneath the blood moon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
